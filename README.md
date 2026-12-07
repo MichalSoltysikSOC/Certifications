@@ -128,7 +128,7 @@ CSEDP - Certified Social Engineering Defense Practitioner
 
 <br>
 
-Issued by GIAC (associated with SANS Institute), Mile2 Cybersecurity Institute, EC-Council, CompTIA, HTB Academy, INE Security, TCM Security, CyberWarFare Labs, CyberDefenders, Cyber5W, The SecOps Group, CertNexus, Hackviser, Zero-Point Security, Level Effect, CYBRIXEN, OPSWAT Academy, Protocol Analysis Institute (WCNA Certification Program), United States Cybersecurity Institute, The Cyber Ledger, Pacific Certifications, Blockchain Council, Global Tech Council and EU Cyber Academy.
+Issued by GIAC (associated with SANS Institute), Mile2 Cybersecurity Institute, EC-Council, CompTIA, HTB Academy, INE Security, TCM Security, CyberWarFare Labs, CyberDefenders, Cyber5W, The SecOps Group, CertNexus, Hackviser, Zero-Point Security, Level Effect, CYBRIXEN, OPSWAT Academy, Protocol Analysis Institute (WCNA Certification Program), United States Cybersecurity Institute, Greyhawk Academy, The Cyber Ledger, Pacific Certifications, Blockchain Council, Global Tech Council and EU Cyber Academy.
 
 <br>
 
