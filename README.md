@@ -48,6 +48,8 @@ eCDFP - eLearnSecurity Certified Digital Forensics Professional
 
 CDFEH - CYBER 5W Digital Forensics Evidence Handler
 
+GCDFP - Greyhawk Certified Digital Forensics Practitioner
+
 ISO/IEC 27037:2012 - Lead Implementer
 
 WCNA - Wireshark Certified Network Analyst
