@@ -96,6 +96,8 @@ CRTeamer - Certified Red Teamer
 
 CCMA - CYBER 5W Certified Malware Analyst
 
+CBFRPro - Certified Binary Fuzzing & Reversing Professional
+
 CRPO - Certified Ransomware Protection Officer
 
 CPDS - Certified Phishing Defense Specialist
