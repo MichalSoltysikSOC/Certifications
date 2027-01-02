@@ -80,6 +80,8 @@ C)PEH - Certified Professional Ethical Hacker
 
 C)VA - Certified Vulnerability Assessor
 
+CVMS - Certified Vulnerability Management Specialist
+
 RvBCWP - Red vs Blue Cyber Warfare Practitioner
 
 CM)IPS - Certified Master Intrusion Prevention Specialist
